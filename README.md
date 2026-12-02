@@ -1,8 +1,8 @@
 ## Demo
 
-Watch the 15-second commercial: [play the demo video](./LORIS_WOOD_SENSE_04_ARABIAN_OUD_TRAP.mp4).
+Watch the 15-second commercial on GitHub Pages: [play the demo video](https://mustafoy570.github.io/3d-luxury-glass/demo.html).
 
-[![LORIS WOOD SENSE demo poster](./LORIS_WOOD_SENSE_POSTER.png)](./LORIS_WOOD_SENSE_04_ARABIAN_OUD_TRAP.mp4)
+[![LORIS WOOD SENSE demo poster](./LORIS_WOOD_SENSE_POSTER.png)](https://mustafoy570.github.io/3d-luxury-glass/demo.html)
 
 ---
 
