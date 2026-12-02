@@ -1,3 +1,11 @@
+## Demo
+
+Watch the 15-second commercial: [play the demo video](./LORIS_WOOD_SENSE_04_ARABIAN_OUD_TRAP.mp4).
+
+[![LORIS WOOD SENSE demo poster](./LORIS_WOOD_SENSE_POSTER.png)](./LORIS_WOOD_SENSE_04_ARABIAN_OUD_TRAP.mp4)
+
+---
+
 # LORIS NICHE — WOOD SENSE (70 ml)
 ### 15-Second Photorealistic 3D Commercial Reel & Luxury Post-Production Pipeline
 
